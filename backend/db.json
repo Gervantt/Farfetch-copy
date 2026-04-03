@@ -1,0 +1,129 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin",
+      "email": "admin@farfetch.com",
+      "password": "$2a$10$HYRHUHTRPUYP/9pnhOxQ1eikAGA3DKmTWT7REczSI3Chr/j6b8b52",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "name": "John Doe",
+      "email": "john@mail.com",
+      "password": "$2a$10$HYRHUHTRPUYP/9pnhOxQ1eikAGA3DKmTWT7REczSI3Chr/j6b8b52",
+      "role": "user"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Gucci GG Marmont Bag",
+      "brand": "Gucci",
+      "price": 2350,
+      "category": "bags",
+      "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600",
+      "description": "Small matelassé leather shoulder bag with GG hardware",
+      "gender": "women"
+    },
+    {
+      "id": 2,
+      "name": "Balenciaga Track Sneakers",
+      "brand": "Balenciaga",
+      "price": 895,
+      "category": "shoes",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600",
+      "description": "Multi-material and multi-layered construction sneakers",
+      "gender": "men"
+    },
+    {
+      "id": 3,
+      "name": "Prada Re-Nylon Jacket",
+      "brand": "Prada",
+      "price": 1890,
+      "category": "clothing",
+      "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600",
+      "description": "Re-Nylon blouson jacket with triangle logo",
+      "gender": "men"
+    },
+    {
+      "id": 4,
+      "name": "Saint Laurent Cassandra Sandals",
+      "brand": "Saint Laurent",
+      "price": 795,
+      "category": "shoes",
+      "image": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=600",
+      "description": "Cassandra leather platform sandals with YSL logo",
+      "gender": "women"
+    },
+    {
+      "id": 5,
+      "name": "Bottega Veneta Pouch",
+      "brand": "Bottega Veneta",
+      "price": 3200,
+      "category": "bags",
+      "image": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=600",
+      "description": "The Pouch in Intrecciato leather, oversize clutch",
+      "gender": "women"
+    },
+    {
+      "id": 6,
+      "name": "Versace Medusa T-Shirt",
+      "brand": "Versace",
+      "price": 450,
+      "category": "clothing",
+      "image": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=600",
+      "description": "Cotton T-shirt with embroidered Medusa head logo",
+      "gender": "men"
+    },
+    {
+      "id": 7,
+      "name": "Dior Saddle Bag",
+      "brand": "Dior",
+      "price": 3800,
+      "category": "bags",
+      "image": "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?w=600",
+      "description": "Saddle bag in blue Dior Oblique jacquard",
+      "gender": "women"
+    },
+    {
+      "id": 8,
+      "name": "Off-White Industrial Belt",
+      "brand": "Off-White",
+      "price": 215,
+      "category": "accessories",
+      "image": "https://images.unsplash.com/photo-1624222247344-550fb60583dc?w=600",
+      "description": "Yellow industrial belt with signature logo",
+      "gender": "unisex"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "userId": 2,
+      "productId": 1,
+      "quantity": 1,
+      "totalPrice": 2350,
+      "status": "delivered",
+      "createdAt": "2025-12-15T10:30:00Z"
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "productId": 3,
+      "quantity": 1,
+      "totalPrice": 1890,
+      "status": "shipped",
+      "createdAt": "2026-01-20T14:00:00Z"
+    },
+    {
+      "userId": 1,
+      "productId": 2,
+      "quantity": 1,
+      "totalPrice": 895,
+      "status": "pending",
+      "createdAt": "2026-04-03T06:35:24.070Z",
+      "id": 3
+    }
+  ]
+}
